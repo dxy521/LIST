@@ -80,15 +80,11 @@
 ## AI对话  
     "https://chat.deepseek.com/" DeepSeek
     "https://www.qianwen.com/" 千问
-    "https://chat.qwen.ai/" Qwen
     "https://www.doubao.com/chat/" 豆包
     "https://www.kimi.com/" Kimi
-    "https://chatglm.cn" 智谱清言
-    "https://chat.z.ai/" 智谱AI
+    "https://chatglm.cn/" 智谱清言
     "https://agent.minimaxi.com/" MiniMax
-    "https://yiyan.baidu.com/" 文心一言
-    "https://chat.baidu.com/" 百度文心助手
-    "https://cp.baidu.com/" 橙篇AI
+    "https://wenxin.baidu.com/" 文心一言
     "https://yuanbao.tencent.com/chat" 腾讯元宝
     "https://xinghuo.xfyun.cn/" 讯飞星火
     "https://xiaoyi.huawei.com/chat/" 华为小艺
@@ -100,10 +96,6 @@
     "https://www.n.cn/ & https://so.n.cn/ & https://bot.n.cn/" 纳米AI搜索
     "https://zhida.zhihu.com/" 知乎直答
     "https://so.csdn.net/chat" C知道
-## AI智能体
-    "https://www.coze.cn/" 扣子
-    "https://agents.baidu.com/center" 文心智能体平台
-    "https://yuanqi.tencent.com/agent-shop" 腾讯元器
 ## AI视频
     "https://jimeng.jianying.com/" 即梦AI
     "https://klingai.kuaishou.com/" 可灵AI
@@ -138,19 +130,13 @@
     "https://musicfree.catcat.work/" MusicFree
     "https://github.com/jgraph/drawio" draw.io流程图
     "https://github.com/Hiram-Wong/ZyPlayer/releases" ZyPlayer
-    "https://www.runningcheese.com/firefox" 奔跑中的奶酪
 ## 浏览器扩展包下载
-    "https://www.centbrowser.cn/ & https://static.centbrowser.com/" 百分浏览器
+    "https://www.centbrowser.cn/" 百分浏览器
     "https://www.catsxp.com/" 猫眼浏览器
-    "https://win32subsystem.live/supermium/" Supermium Web Browser
-    "https://microsoftedge.microsoft.com/addons/Microsoft-Edge-Extensions-Home/" Edge 加载项
+    "https://www.runningcheese.com/firefox" 奔跑中的奶酪
+    "https://microsoftedge.microsoft.com/addons/Microsoft-Edge-Extensions-Home/" Edge加载项
     "https://www.crxsoso.com/" Crx搜搜
     "https://chrome.zzzmh.cn/index" 极简插件
-    "https://crxdl.com/" CrxDL
-    "https://www.crx4chrome.com/" Crx4Chrome
-    "https://www.kuozhanmi.com/" 扩展迷
-    "https://www.chajianxw.com/" 插件小屋
-    "https://huajiakeji.com/" 画夹
 ## 浏览器脚本下载
     "https://greasyfork.org/zh-CN" Greasy Fork
     "https://sleazyfork.org/zh-CN/" Sleazy Fork
@@ -159,8 +145,7 @@
     "https://home.greasyfork.org.cn/zh-hans" GreasyFork代理加速脚本下载工具站
     "https://github.akams.cn/" Github Proxy加速
 ## 开源阅读app书源分享
-    "https://github.com/Huibq/keep-alive" 洛雪音乐音源、MusicFree音源
-    "https://github.com/lyswhut/lx-music-desktop/issues/5" 音乐无法加载的问题
+    "https://github.com/pdone/lx-music-source" 洛雪音乐源
     "https://source.zgqinc.gq/" 各种源大型整合
     "https://yuedu.miaogongzi.net/" 阅读书源
     "https://www.yckceo.com/yuedu/shuyuans/index.html" 阅读 - 源仓库
@@ -171,6 +156,7 @@
     "https://kinhdown.kinh.cc/" 百度云盘在线解析
     "https://189.ly93.cc/" 天翼云直链解析 - 涟漪
     "https://ctfile.qinlili.bid/" 城通网盘解析器
+    "https://www.ziyuanshare.cc/" 万能网盘链接生成/修改工具 V1.0 - 小q
 ## 翻墙ssr分享
     "https://freefq.com/free-ssr/" 免费ssr节点分享
     "https://www.youneed.win/free-ssr" 免费SSR
@@ -182,18 +168,17 @@
 ## Windows & office & UWP软件下载
     "https://github.com/massgravel/Microsoft-Activation-Scripts/releases" Microsoft-Activation-Scripts激活工具
     "https://github.com/abbodi1406/KMS_VL_ALL_AIO/releases" KMS_VL_ALL_AIO激活工具
-    "https://hellowindows.cn/" HelloWindows
-    "https://bbs.pcbeta.com/" 微软极客社区
     "https://store.rg-adguard.net/" Microsoft Store
+    "https://hellowindows.net/" HelloWindows
+    "https://bbs.pcbeta.com/" 微软极客社区
     "https://www.xitongku.com/" MSDN系统库
     "https://msdn.sjjzm.com/" MSDN - 山己几子木
 ## 破解软件下载
     "http://www.aichunjing.com/" 爱纯净
     "https://www.ghxi.com/" 果核剥壳
-    "http://www.sixyin.com/" 六音软件
     "https://rmsys.top/" 入梦资源站
     "https://blog.ruancang.net" 软仓
-    "www.ziyuanshare.cc/?p=40" 小q轻创日记
+    "https://ziyuanshare.com/" 小q轻创
 ## 远程工具下载
     "https://www.todesk.com/" ToDesk
     "https://sunlogin.oray.com/" 向日葵
@@ -366,14 +351,6 @@
     "http://colormind.io/" Colormind
     "https://colorhunt.co/" Color Hunt
     "https://www.radix-ui.com/colors" Radix Colors
-## 看电视
-    "https://ddys.pro/" 低端影视
-    "https://ixkw.cc/"  星空影院
-    "https://sigu.app/"  思古导航
-    "https://www.zjnav.cc/dy"  终极网址库
-    "http://www.549.tv/" 影视森林
-    "http://www.25hjw.com/hanju/vod33.html" 20韩剧网
-    "https://www.aijujitv.cc/list/9.html" 剧集TV
 ## 部署的系统
     "\\10.10.1.210" CSG合肥内网服务器
     "http://oa.csg.com.cn:8089/" 科大智能OA系统

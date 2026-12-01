@@ -1,14 +1,3 @@
-## 在线抠图
-    "https://www.iloveimg.com/zh-cn/convert-to-jpg" 图像转JPG
-    "https://www.remove.bg/zh" remove.bg
-    "https://arc.tencent.com/zh/ai-demos/faceRestoration" ARC官网
-    "https://www.hama.app/" AI 图像擦除器 - hama.app
-    "https://www.miankoutupian.com/" 免抠图片网
-    "https://bgsub.cn/webapp/" BgSub
-    "https://pixian.ai/" Pixian.AI
-    "https://cloudconvert.com/" CloudConvert
-    "https://photokit.com/?lang=zh" 免费在线图片编辑器 -PhotoKit.com
-    "https://heicjpeg.com/cn" HEIC转JPG转换器– 100％免费
 ## 标准规范
     "http://www.epri.sgcc.com.cn/html/epri/gb/syjc/dzgg/index.shtml" 中国电科院-检测公告
     "https://ecp.sgcc.com.cn/ecp2.0/portal/#/list/list-spe/2018032600289606_1_2018032700291334" 国网电商
@@ -77,34 +66,6 @@
     "https://rs.jshrss.jiangsu.gov.cn/web/login" 江苏人社网办大厅
     "https://m.mynj.cn:11097/commlogin/" 南京市网上公共服务平台
     "http://gjj.nanjing.gov.cn/wsbsdt/" 南京住房公积金管理中心
-## AI对话  
-    "https://chat.deepseek.com/" DeepSeek
-    "https://www.qianwen.com/" 千问
-    "https://www.doubao.com/chat/" 豆包
-    "https://www.kimi.com/" Kimi
-    "https://chatglm.cn/" 智谱清言
-    "https://agent.minimaxi.com/" MiniMax
-    "https://wenxin.baidu.com/" 文心一言
-    "https://yuanbao.tencent.com/chat" 腾讯元宝
-    "https://xinghuo.xfyun.cn/" 讯飞星火
-    "https://xiaoyi.huawei.com/chat/" 华为小艺
-    "https://www.tiangong.cn/" 天工AI
-    "https://www.wenxiaobai.com/" 问小白
-    "https://www.stepfun.com/" 阶跃AI
-## AI搜索
-    "https://metaso.cn/" 秘塔AI搜索
-    "https://www.n.cn/ & https://so.n.cn/ & https://bot.n.cn/" 纳米AI搜索
-    "https://zhida.zhihu.com/" 知乎直答
-    "https://so.csdn.net/chat" C知道
-## AI视频
-    "https://jimeng.jianying.com/" 即梦AI
-    "https://klingai.kuaishou.com/" 可灵AI
-## AI原型
-    "https://www.figma.com/ai/" Figma AI
-    "https://modao.cc/feature/ai.html" 墨刀AI
-    "https://mastergo.com/ai" MasterGo/莫高设计AI
-    "https://jsai.cc/ai/create" 即时AI
-    "https://www.mockplus.cn/ai" 摹客AI
 ## 第三方聚合AI
     "https://ai.dangbei.com/chat" 当贝AI
     "http://124.220.104.235/web/chatgpt" 公益chatgpt导航            
@@ -215,6 +176,17 @@
     "https://www.51pptmoban.com/" 51PPT模板网
     "https://www.ypppt.com/" 优品PPT
     "https://www.1ppt.com/" 第一PPT
+## 在线抠图
+    "https://www.iloveimg.com/zh-cn/convert-to-jpg" 图像转JPG
+    "https://www.remove.bg/zh" remove.bg
+    "https://arc.tencent.com/zh/ai-demos/faceRestoration" ARC官网
+    "https://www.hama.app/" AI 图像擦除器 - hama.app
+    "https://www.miankoutupian.com/" 免抠图片网
+    "https://bgsub.cn/webapp/" BgSub
+    "https://pixian.ai/" Pixian.AI
+    "https://cloudconvert.com/" CloudConvert
+    "https://photokit.com/?lang=zh" 免费在线图片编辑器 -PhotoKit.com
+    "https://heicjpeg.com/cn" HEIC转JPG转换器– 100％免费
 ## 文件翻译
     "https://yi.qq.com/zh-CN/index" 腾讯交互翻译TranSmart
     "https://www.onlinedoctranslator.com/" 在线文档翻译器
@@ -266,20 +238,6 @@
 ## 地图在线编辑
     "https://axhub.im/maps/" Axure 全国SVG地图元件库
     "https://datav.aliyun.com/portal/school/atlas/area_selector" DataV.GeoAtlas地理小工具系列
-## 图标资源下载
-    "https://www.iconfont.cn/" iconfont矢量图标库
-    "https://qingicon.com/" QingIcon
-    "https://www.remixicon.com/" Remix Icon
-    "https://heroicons.com/" Heroicons
-    "https://www.streamlinehq.com/" Streamline Icons
-    "https://lineicons.com/" Lineicons
-    "https://pikaicons.com/" Pikaicons
-    "https://fontawesome.com/" Font Awesome
-    "https://lordicon.com/" Lordicon
-    "https://feathericons.com/" Feather
-    "https://iconmonstr.com/" iconmonstr
-    "https://icons.bootcss.com/" Bootstrap 图标库
-    "https://iconpark.oceanengine.com/home" ByteDance IconPark
 ## 设计图分享社区
     "https://www.figma.cool/" Figma 中文社区
     "https://figmachina.com/" FigmaChina
@@ -344,13 +302,6 @@
     "https://js.design/tutorial/63d8fb2cdb1619752d598839"  即时设计-导入Axure
     "https://pixso.cn/axure-file-import/" Pixso官网 - Axure文件导入
     "https://codesign.qq.com/download?tab=axure" CoDesign - 插件下载
-## 设计调色盘
-    "https://mycolor.space" ColorSpace
-    "https://webgradients.com/" Fresh Background Gradients
-    "https://www.webdesignrankings.com/resources/lolcolors/" LOL Colors
-    "http://colormind.io/" Colormind
-    "https://colorhunt.co/" Color Hunt
-    "https://www.radix-ui.com/colors" Radix Colors
 ## 部署的系统
     "\\10.10.1.210" CSG合肥内网服务器
     "http://oa.csg.com.cn:8089/" 科大智能OA系统

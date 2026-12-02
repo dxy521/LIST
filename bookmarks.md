@@ -1,3 +1,7 @@
+## 搜索地址填写
+    "https://www.bing.com/search?q=%s&PC=U316&FORM=CHROMN" chrome用
+    "https://cn.bing.com/search?q=%s&PC=EDGSPH&FORM=EDGE" edge用
+    "https://www.bing.com/search?q=%s&PC=MOZI&FORM=MOZLBR" firefox用
 ## 标准规范
     "http://www.epri.sgcc.com.cn/html/epri/gb/syjc/dzgg/index.shtml" 中国电科院-检测公告
     "https://ecp.sgcc.com.cn/ecp2.0/portal/#/list/list-spe/2018032600289606_1_2018032700291334" 国网电商

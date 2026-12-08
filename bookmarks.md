@@ -174,6 +174,7 @@
 ## 壁纸下载
     "https://bz.zzzmh.cn/" 极简壁纸
     "https://qingbizhi.com/" 轻壁纸
+    "https://haowallpaper.com/" 哲风壁纸
 ## 免费PPT模板下载
     "https://www.pptsupermarket.com/" PPT超级市场官网
     "https://www.pptmianfei.com/" PPT免费网

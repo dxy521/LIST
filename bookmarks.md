@@ -70,11 +70,6 @@
     "https://rs.jshrss.jiangsu.gov.cn/web/login" 江苏人社网办大厅
     "https://m.mynj.cn:11097/commlogin/" 南京市网上公共服务平台
     "http://gjj.nanjing.gov.cn/wsbsdt/" 南京住房公积金管理中心
-## 第三方聚合AI
-    "https://ai.dangbei.com/chat" 当贝AI
-    "http://124.220.104.235/web/chatgpt" 公益chatgpt导航            
-    "https://codenews.cc/chatgpt" CodeNews
-    "https://qwq.aigpu.cn/" Free QWQ-免费分布式AI算力平台
 ## AI导航
     "https://openi.cn/" OpenI - AI时代
     "https://www.faxianai.com/" 发现AI
@@ -145,16 +140,8 @@
     "https://blog.ruancang.net" 软仓
     "https://ziyuanshare.com/" 小q轻创
 ## 远程工具下载
-    "https://www.todesk.com/" ToDesk
-    "https://sunlogin.oray.com/" 向日葵
-    "https://uuyc.163.com/" 网易UU远程
-    "https://anydesk.com/zhs" AnyDesk
-    "https://www.teamviewer.cn/cn/" TeamViewer
     "https://github.com/rustdesk/rustdesk-server/releases" Releases · rustdesk/rustdesk-server
     "https://github.com/rustdesk/rustdesk/releases" Releases · rustdesk/rustdesk
-    "https://gitcode.com/gh_mirrors/bi/billd-desk &  https://github.com/galaxy-s10/billd-desk" billd-desk
-    "https://www.hoptodesk.com/cn" HopToDesk
-    "https://deeplink.cloud/" DeepLink
     "https://www.asklink.com/" 连连控
     "https://www.os-os.com/" 无界趣连
     "https://www.raylink.live/" RayLink

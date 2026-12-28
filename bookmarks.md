@@ -6,38 +6,8 @@
     "http://www.epri.sgcc.com.cn/html/epri/gb/syjc/dzgg/index.shtml" 中国电科院-检测公告
     "https://ecp.sgcc.com.cn/ecp2.0/portal/#/list/list-spe/2018032600289606_1_2018032700291334" 国网电商
     "https://www.bidding.csg.cn/zbcg/index.jhtml" 南网供应链
-    "https://std.samr.gov.cn/" 全国标准信息公共服务平台
-    "https://openstd.samr.gov.cn/bzgk/gb/" 国家标准全文公开
-    "https://dbba.sacinfo.org.cn/" 地方标准信息服务平台
-    "https://hbba.sacinfo.org.cn/" 行业标准信息服务平台
-    "https://www.cnsis.org.cn/" 上海市质量和标准化研究院
-    "https://zlzx.zjamr.zj.gov.cn/bzzx/" 浙江标准在线
-    "https://www.cssn.net.cn/cssn/index" 中国标准服务网
-    "http://www.bzfxw.com/biaozhun.html" 标准规范免费下载网
-    "http://www.upbz.net/" UPBZ免费标准下载网
-    "https://www.biaozhun.org/" 标准网
-    "http://www.bzmfxz.com/" 建筑工程资料范本
-    "http://www.bzxzk.net/" 标准下载库
-    "http://www.bzko.com/" 标准库
-    "http://gb99.cn/" 国标久久
-    "http://worksatlas.com/#/index" 工程随身宝
-    "https://www.wdfxw.net/" WDFXW文档分享网
-    "http://www.csres.com/" 查标准上工标网
-    "http://www.standardcn.com/" 欢迎光临标准网
-    "https://www.bzxz.net/" 标准下载网
-    "https://www.11bz.com/" 标准网
-    "http://www.bzton.com/" 标准通
-    "http://app.weboos.com/updateLog.shtml" 标准百事通
-    "https://www.kqqw.com/" 库七七
-    "https://www.guifan.net/" 规范网
-    "https://www.wendang.net/" 文档网
-    "https://www.zhulouren.com/" 筑楼人
-## 视频学习网站
-    "https://basic.smartedu.cn/" 国家中小学智慧教育平台
-    "http://le.ouchn.cn/home" 终身教育平台
-    "https://www.icourse163.org/" 中国大学MOOC(慕课)
-    "https://higher.smartedu.cn/" 国家高等教育智慧教育平台
-    "https://vocational.smartedu.cn/NationalHome" 国家职业教育智慧教育平台
+    "https://ecp.impc.com.cn:21002/portal/#/list/list-spe/2018032600289606_1_2018032700291334" 蒙西电商
+    "https://ggzyjy.nmg.gov.cn/jyxx/jyxxss/" 蒙西交易网
 ## 知识产权官方网站
     "https://pss-system.cponline.cnipa.gov.cn/conventionalSearch" 专利检索及分析
     "https://register.ccopyright.com.cn/login.html?linkBackUrl="https://register.ccopyright.com.cn/manage.html" 软著
@@ -66,6 +36,12 @@
     "http://www.cpta.com.cn/index.html" 中国人事考试网
     "https://www.kaola100.com/resource/r/list?classId=22" 注电_考拉网校资源下载
     "http://club.topsage.com/forum-598-1.html" 注电-大家论坛
+## 视频学习网站
+    "https://basic.smartedu.cn/" 国家中小学智慧教育平台
+    "http://le.ouchn.cn/home" 终身教育平台
+    "https://www.icourse163.org/" 中国大学MOOC(慕课)
+    "https://higher.smartedu.cn/" 国家高等教育智慧教育平台
+    "https://vocational.smartedu.cn/NationalHome" 国家职业教育智慧教育平台
 ## 南京社保
     "https://rs.jshrss.jiangsu.gov.cn/web/login" 江苏人社网办大厅
     "https://m.mynj.cn:11097/commlogin/" 南京市网上公共服务平台

@@ -66,6 +66,7 @@
     "https://musicfree.catcat.work/" MusicFree
     "https://github.com/jgraph/drawio" draw.io流程图
     "https://github.com/Hiram-Wong/ZyPlayer/releases" ZyPlayer
+    "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher" WorkBuddy-Prompt-Patcher
 ## 浏览器扩展包下载
     "https://www.centbrowser.cn/" 百分浏览器
     "https://www.catsxp.com/" 猫眼浏览器
